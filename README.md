@@ -686,7 +686,6 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
-- [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
 - [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
 - [Action Scraper API](https://github.com/piloterr/action-scraper)
 - [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
