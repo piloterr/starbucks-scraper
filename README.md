@@ -16,9 +16,9 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Starbucks Menu API](#starbucks-menu-api) | `/v2/starbucks/menu` | 3 | Full Starbucks menu for one café, with the default-size price of each item. Prices use browser rendering. |
-| [Starbucks Product API](#starbucks-product-api) | `/v2/starbucks/product` | 3 | One Starbucks item at one café, with a price for every size. Get the café from Search first. Prices use browser rendering. |
-| [Starbucks Search API](#starbucks-search-api) | `/v2/starbucks/search` | 3 | Nearest Starbucks cafés from coordinates or a store-locator URL. Returns address, hours, amenities, and the store number used by Menu and Product. |
+| [Starbucks Menu API](#starbucks-menu-api) | `/v2/starbucks/menu` | 300 | Full Starbucks menu for one café, with the default-size price of each item. Prices use browser rendering. |
+| [Starbucks Product API](#starbucks-product-api) | `/v2/starbucks/product` | 300 | One Starbucks item at one café, with a price for every size. Get the café from Search first. Prices use browser rendering. |
+| [Starbucks Search API](#starbucks-search-api) | `/v2/starbucks/search` | 300 | Nearest Starbucks cafés from coordinates or a store-locator URL. Returns address, hours, amenities, and the store number used by Menu and Product. |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Full Starbucks menu for one café, with the default-size price of each item. Prices use browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/starbucks/menu` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/starbucks/menu` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -287,7 +287,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 One Starbucks item at one café, with a price for every size. Get the café from Search first. Prices use browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/starbucks/product` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/starbucks/product` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -435,7 +435,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Nearest Starbucks cafés from coordinates or a store-locator URL. Returns address, hours, amenities, and the store number used by Menu and Product.
 
-`GET | POST https://api.piloterr.com/v2/starbucks/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/starbucks/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -658,7 +658,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/starbucks/menu` **3**, `/v2/starbucks/product` **3**, `/v2/starbucks/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/starbucks/menu` **300**, `/v2/starbucks/product` **300**, `/v2/starbucks/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Starbucks API return?
 
